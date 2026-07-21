@@ -1,0 +1,6 @@
+{
+  "appId": "com.ytstream.pro",
+  "appName": "YT Stream Pro",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
